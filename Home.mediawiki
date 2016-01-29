@@ -65,3 +65,9 @@ Structure
   Constants                                        221
     Global Constants                               215 (97.29%)
     Class Constants                                  6 (2.71%)
+
+
+Danils-MBP:Sites danil$ phpcpd mlm
+phpcpd 2.0.2 by Sebastian Bergmann.
+
+Found 53 exact clones with 3264 duplicated lines in 61 files:
