@@ -1,0 +1,67 @@
+MLM Code Analys
+
+Before migration
+
+Danils-MBP:Sites danil$ phploc mlm
+phploc 3.0.0 by Sebastian Bergmann.
+
+Directories                                         41
+Files                                              246
+
+Size
+  Lines of Code (LOC)                            37654
+  Comment Lines of Code (CLOC)                    8365 (22.22%)
+  Non-Comment Lines of Code (NCLOC)              29289 (77.78%)
+  Logical Lines of Code (LLOC)                    9019 (23.95%)
+    Classes                                       4134 (45.84%)
+      Average Class Length                          42
+        Minimum Class Length                         0
+        Maximum Class Length                       176
+      Average Method Length                          7
+        Minimum Method Length                        0
+        Maximum Method Length                       96
+    Functions                                     1266 (14.04%)
+      Average Function Length                       15
+    Not in classes or functions                   3619 (40.13%)
+
+Cyclomatic Complexity
+  Average Complexity per LLOC                     0.40
+  Average Complexity per Class                   21.48
+    Minimum Class Complexity                      1.00
+    Maximum Class Complexity                    117.00
+  Average Complexity per Method                   4.93
+    Minimum Method Complexity                     1.00
+    Maximum Method Complexity                    69.00
+
+Dependencies
+  Global Accesses                                 1464
+    Global Constants                               437 (29.85%)
+    Global Variables                               201 (13.73%)
+    Super-Global Variables                         826 (56.42%)
+  Attribute Accesses                              2053
+    Non-Static                                    2050 (99.85%)
+    Static                                           3 (0.15%)
+  Method Calls                                    1748
+    Non-Static                                    1443 (82.55%)
+    Static                                         305 (17.45%)
+
+Structure
+  Namespaces                                         0
+  Interfaces                                         0
+  Traits                                             0
+  Classes                                           97
+    Abstract Classes                                 2 (2.06%)
+    Concrete Classes                                95 (97.94%)
+  Methods                                          511
+    Scope
+      Non-Static Methods                           483 (94.52%)
+      Static Methods                                28 (5.48%)
+    Visibility
+      Public Methods                               477 (93.35%)
+      Non-Public Methods                            34 (6.65%)
+  Functions                                         84
+    Named Functions                                 84 (100.00%)
+    Anonymous Functions                              0 (0.00%)
+  Constants                                        221
+    Global Constants                               215 (97.29%)
+    Class Constants                                  6 (2.71%)
